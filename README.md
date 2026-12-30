@@ -1,68 +1,90 @@
 <div align="center">
 
-# Ramon Leal Frazão
+<img src="./assets/banner.svg" alt="Ramon Leal Frazão — Segurança da Informação, GRC, Cloud Security e Blue Team" width="100%" />
 
-### Segurança da Informação · GRC · Cloud Security · Blue Team
-
-**Recife, PE — Brasil** · IT Governance Intern @ **Certta** · Segurança da Informação @ **CESAR School** · Bacharel em Direito
+<br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ramon_Leal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramon-leal)
-[![Email](https://img.shields.io/badge/Email-ramonlealfrazao%40hotmail.com-2563EB?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:ramonlealfrazao@hotmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ramonlealfrazao-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramonlealfrazao)
+[![Email](https://img.shields.io/badge/Email-ramonlealfrazao%40hotmail.com-06B6D4?style=for-the-badge&logo=minutemailer&logoColor=050811)](mailto:ramonlealfrazao@hotmail.com)
+[![Location](https://img.shields.io/badge/Recife%2C_PE-Brasil-10B981?style=for-the-badge&logo=googlemaps&logoColor=050811)](https://github.com/ramonlealfrazao)
 
 </div>
 
 ---
 
-### Sobre mim
+```bash
+$ whoami
+ramon.leal :: Information Security · GRC · Cloud Security · Blue Team
 
-Profissional de **Segurança da Informação** com atuação em **GRC (Governança, Riscos e Conformidade)**, privacidade, controles de segurança e conscientização. Combino **visão jurídico-regulatória** (Bacharel em Direito) com **formação técnica em Cibersegurança** (CESAR School) para construir políticas, controles auditáveis e soluções reais de segurança.
-
-- **Atualmente:** IT Governance Intern (Cibersegurança / GRC) na **Certta** — políticas e normas internas, avaliação de maturidade com **CIS Controls**, apoio a auditorias, organização de evidências, **PCN** e gestão de riscos de TI.
-- **Experiência anterior:** Estágio em Governança de Privacidade e Proteção de Dados (LGPD / DPIAs / simulações de phishing e treinamentos) na **Wentz Vieira Hentges & Schettert Advocacia**.
-- **Foco atual:** Engenharia de Segurança & GRC, Cloud Security (AWS), Linux/RHEL, Blue Team / SOC (TryHackMe) e desenvolvimento de ferramentas de segurança em Python e TypeScript.
+$ cat /etc/security-profile.conf
+CURRENT_ROLE="IT Governance Intern (Cibersegurança / GRC) @ Certta"
+EDUCATION="Cibersegurança @ CESAR School (2025–2027) + Bacharel em Direito (UNIAESO)"
+CORE_DOMAINS="CIS Controls · ISO/IEC 27001 · LGPD/DPIA · PCN · Gestão de Riscos · Auditorias"
+TECHNICAL_TRACK="Linux/RHEL (RH124) · AWS Cloud Security · SOC/Blue Team (TryHackMe) · Python"
+```
 
 ---
 
-### Competências & Stack
+### Arquitetura de Competências
 
-| Pilar | Tecnologias, Frameworks & Práticas |
+| Domínio | Frameworks, Ferramentas & Práticas |
 | :--- | :--- |
-| **GRC & Privacidade** | `CIS Controls` · `ISO/IEC 27001` · `ISO 31000 / 38500 / 19011` · `LGPD` · `DPIA` · `PCN` · Auditorias & Evidências · Human Risk |
-| **SOC & Blue Team** | Monitoramento de Eventos · Fundamentos de Resposta a Incidentes · Análise de Vulnerabilidades · Hardening · TryHackMe |
-| **Sistemas & Redes** | `Linux / RHEL (RH124)` · `Windows` · `TCP/IP` · `DNS` · `Firewall` · `VPN` · `WLAN` |
-| **Cloud & Desenvolvimento** | `AWS (Cloud Security)` · `Python` · `FastAPI` · `PostgreSQL (RLS)` · `TypeScript` · `Next.js` · `Docker` · `C++ (ESP32)` |
+| **GRC & Privacidade** | ![CIS Controls](https://img.shields.io/badge/CIS_Controls-0d192b?style=flat-square&logo=shield&logoColor=22d3ee) ![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001-0d192b?style=flat-square&logo=checkmarx&logoColor=34d399) ![LGPD](https://img.shields.io/badge/LGPD_%2F_DPIA-0d192b?style=flat-square&logo=databricks&logoColor=22d3ee) ![PCN](https://img.shields.io/badge/PCN_%26_Riscos-0d192b?style=flat-square&logo=statuspage&logoColor=34d399) · Políticas, Auditorias, Evidências & Human Risk |
+| **SOC & Blue Team** | ![TryHackMe](https://img.shields.io/badge/TryHackMe-0d192b?style=flat-square&logo=tryhackme&logoColor=ef4444) ![Incident Response](https://img.shields.io/badge/Incident_Response-0d192b?style=flat-square&logo=dependabot&logoColor=22d3ee) · Monitoramento de Eventos, Análise de Vulnerabilidades & Hardening |
+| **Sistemas & Redes** | ![Red Hat](https://img.shields.io/badge/RHEL_%2F_Linux-0d192b?style=flat-square&logo=redhat&logoColor=ee0000) ![Windows](https://img.shields.io/badge/Windows-0d192b?style=flat-square&logo=windows&logoColor=38bdf8) ![Networking](https://img.shields.io/badge/TCP%2FIP_%C2%B7_DNS_%C2%B7_Firewall_%C2%B7_VPN-0d192b?style=flat-square&logo=cisco&logoColor=22d3ee) |
+| **Cloud & Engenharia** | ![AWS](https://img.shields.io/badge/AWS_Cloud_Security-0d192b?style=flat-square&logo=amazonwebservices&logoColor=fbbf24) ![Python](https://img.shields.io/badge/Python-0d192b?style=flat-square&logo=python&logoColor=38bdf8) ![FastAPI](https://img.shields.io/badge/FastAPI-0d192b?style=flat-square&logo=fastapi&logoColor=34d399) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_RLS-0d192b?style=flat-square&logo=postgresql&logoColor=60a5fa) ![Next.js](https://img.shields.io/badge/Next.js_%2F_TS-0d192b?style=flat-square&logo=nextdotjs&logoColor=f8fafc) ![Docker](https://img.shields.io/badge/Docker-0d192b?style=flat-square&logo=docker&logoColor=22d3ee) |
 
 ---
 
-### Projetos em Destaque
+### Projetos de Segurança em Destaque
 
-| Projeto | Descrição | Stack / Foco |
-| :--- | :--- | :--- |
-| **Security Hub** *(SaaS privado)* | Plataforma multi-tenant de **Human Risk & Security Awareness** com PostgreSQL RLS, MFA/SSO OIDC, simulações seguras de phishing, políticas imutáveis, GRC e pacotes de evidências. | `Python` · `FastAPI` · `PostgreSQL` · `Next.js` · `GRC` |
-| [**ORIS**](https://github.com/ramonlealfrazao/oris) | Plataforma web de governança de dados para unidades de saúde bucal (**CESAR School + Secretaria de Saúde do Recife**), estruturada com base em ISO 27000, 38500, 19011 e 31000. | `Python` · `Data Governance` · `ISO 27001` |
-| [**Sistema Criptográfico & Ataques**](https://github.com/ramonlealfrazao/sistema-criptografico-ataques) | Implementação de cifra própria **SPN-128 + AES-256**, esteganografia, detecção de anomalias com IA e análise prática de ataques (**CESAR School**). | `Python` · `Cryptography` · `AES-256` |
-| [**ESP32 IoT Security System**](https://github.com/ramonlealfrazao/ESP32-IoT-Security-System) | Sistema embarcado em **ESP32** voltado para segurança IoT, com mitigação ativa anti-brute force através de isolamento de rede. | `C++` · `ESP32` · `IoT Security` |
-| [**Human Risk & Awareness Tracker**](https://github.com/ramonlealfrazao/Human-Risk-Security-Awareness) | Painel em Python para monitoramento de indicadores de risco humano (phishing, conclusão de treinamentos e áreas prioritárias). | `Python` · `Security Awareness` · `Metrics` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Security Hub — Human Risk &amp; Awareness SaaS <code>[Private]</code></h4>
+      <p>Plataforma SaaS multi-tenant para <b>Human Risk Management</b>, simulações seguras de phishing (zero coleta de credenciais), políticas imutáveis, GRC, LGPD e pacotes de evidências auditáveis.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>PostgreSQL RLS</code> · <code>Next.js</code> · <code>SSO/MFA</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ramonlealfrazao/sistema-criptografico-ataques">Sistema Criptográfico &amp; Análise de Ataques</a></h4>
+      <p>Cifra própria <b>SPN-128 + AES-256</b>, esteganografia, detecção de anomalias com IA e simulação prática de ataques criptográficos (<b>CESAR School</b>).</p>
+      <p><code>Python</code> · <code>AES-256</code> · <code>SPN-128</code> · <code>Steganography</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ramonlealfrazao/oris">ORIS — Governança de Dados em Saúde</a></h4>
+      <p>Plataforma web de governança de dados para unidades de saúde bucal (<b>CESAR School + Secretaria de Saúde do Recife</b>), com requisitos alinhados às normas <b>ISO 27000, 38500, 19011 e 31000</b>.</p>
+      <p><code>Python</code> · <code>GRC</code> · <code>ISO 27001</code> · <code>Data Governance</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ramonlealfrazao/ESP32-IoT-Security-System">ESP32 IoT Security System</a></h4>
+      <p>Sistema embarcado em <b>ESP32</b> voltado para segurança IoT com <b>mitigação ativa anti-brute force</b> através de isolamento automático de rede.</p>
+      <p><code>C++</code> · <code>ESP32</code> · <code>IoT Security</code> · <code>Network Isolation</code></p>
+    </td>
+  </tr>
+</table>
+
+> Veja também: [**Human Risk & Security Awareness Tracker**](https://github.com/ramonlealfrazao/Human-Risk-Security-Awareness) — painel em Python para acompanhar indicadores de risco humano e direcionar ações de conscientização.
 
 ---
 
-### Certificações & Formação
+### Experiência & Credenciais
 
-- **Tecnologia em Segurança da Informação (Cibersegurança)** — CESAR School *(2025 – 2027)*
-- **Bacharelado em Direito** — UNIAESO *(2016 – 2020)*
+- **IT Governance Intern · Cibersegurança / GRC** — *Certta* *(Abr/2026 – atual)*: manuais e políticas de segurança, maturidade **CIS Controls**, controles de acesso e logging, auditorias, evidências e **PCN**.
+- **Estagiário em Governança de Privacidade e Proteção de Dados (GRC)** — *Wentz Vieira Hentges & Schettert Advocacia* *(Jan/2026 – Abr/2026)*: **DPIAs**, políticas **LGPD**, campanhas de phishing, treinamentos e triagem inicial de incidentes.
 - **Certificações & Cursos:**
-  - Google Cybersecurity Professional Certificate *(Google / Coursera)*
-  - Red Hat System Administration I *(RH124)*
-  - Cisco Introduction to Cybersecurity & Cyber Threat Management
-  - Cisco Network Technician Career Path
-  - IBM Cybersecurity Fundamentals
+  - `Google Cybersecurity Professional Certificate` *(Google / Coursera)*
+  - `Red Hat System Administration I (RH124)`
+  - `Cisco Introduction to Cybersecurity & Cyber Threat Management`
+  - `Cisco Network Technician Career Path`
+  - `IBM Cybersecurity Fundamentals`
 
 ---
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramonlealfrazao&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramonlealfrazao&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramonlealfrazao&show_icons=true&bg_color=070b14&title_color=22d3ee&icon_color=34d399&text_color=cbd5e1&border_color=1e293b&border_radius=12)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramonlealfrazao&layout=compact&bg_color=070b14&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&border_radius=12)
 
 </div>

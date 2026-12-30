@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ramon Leal Frazão — Segurança da Informação, GRC, Cloud Security e Blue Team">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#0b1222"/>
+      <stop offset="100%" stop-color="#071525"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="86%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.1"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base & Glows -->
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowCyan)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowEmerald)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#22d3ee" stroke-opacity="0.24" stroke-width="1.5"/>
+
+  <!-- Top Terminal Status Pill -->
+  <g transform="translate(56, 44)">
+    <rect width="318" height="30" rx="15" fill="#0d192b" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4.5" fill="#34d399"/>
+    <text x="34" y="19.5" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.2">SEC_PROFILE :: GRC / BLUE TEAM</text>
+  </g>
+
+  <!-- Main Name & Headline -->
+  <text x="56" y="138" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="0.5">
+    RAMON LEAL FRAZÃO
+  </text>
+
+  <rect x="56" y="156" width="460" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <text x="56" y="192" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="1.5">
+    SEGURANÇA DA INFORMAÇÃO  ·  GRC  ·  CLOUD SECURITY  ·  BLUE TEAM
+  </text>
+
+  <text x="56" y="226" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5">
+    IT Governance @ Certta  ·  Cibersegurança @ CESAR School  ·  Bacharel em Direito  ·  Recife, PE
+  </text>
+
+  <!-- Bottom Tech Pills -->
+  <g transform="translate(56, 248)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+    <rect x="0" y="0" width="112" height="26" rx="6" fill="#0d192b" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="14" y="17" fill="#6ee7b7">ISO 27001</text>
+
+    <rect x="122" y="0" width="124" height="26" rx="6" fill="#0d192b" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <text x="135" y="17" fill="#67e8f9">CIS Controls</text>
+
+    <rect x="256" y="0" width="106" height="26" rx="6" fill="#0d192b" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="270" y="17" fill="#6ee7b7">LGPD / DPIA</text>
+
+    <rect x="372" y="0" width="128" height="26" rx="6" fill="#0d192b" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <text x="385" y="17" fill="#67e8f9">Linux · AWS</text>
+
+    <rect x="510" y="0" width="126" height="26" rx="6" fill="#0d192b" stroke="#34d399" stroke-opacity="0.35"/>
+    <text x="524" y="17" fill="#6ee7b7">Python · RLS</text>
+  </g>
+
+  <!-- Right Cyber Shield Emblem -->
+  <g transform="translate(970, 56)">
+    <!-- Outer radar rings -->
+    <circle cx="95" cy="94" r="88" fill="none" stroke="#22d3ee" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle cx="95" cy="94" r="68" fill="none" stroke="#34d399" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Shield path -->
+    <path d="M95 28 L146 48 V96 C146 130 124 154 95 166 C66 154 44 130 44 96 V48 Z"
+          fill="#0b182c" stroke="#22d3ee" stroke-width="2.4"/>
+    <path d="M95 40 L135 56 V94 C135 121 118 140 95 150 C72 140 55 121 55 94 V56 Z"
+          fill="#0f223d" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
+    <!-- Check / Lock motif inside shield -->
+    <path d="M77 95 L90 108 L115 80" fill="none" stroke="#34d399" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Circuit nodes -->
+    <circle cx="95" cy="18" r="3" fill="#22d3ee"/>
+    <circle cx="172" cy="94" r="3" fill="#34d399"/>
+    <circle cx="18" cy="94" r="3" fill="#22d3ee"/>
+    <circle cx="95" cy="178" r="3" fill="#34d399"/>
+  </g>
+</svg>
